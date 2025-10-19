@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahib Suri Bags - Minimal Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <h1> Suri luggage</h1>
+            <nav>
+                <a href="#bags-section">Shop</a>
+                <a href="#liked-section"><i class="far fa-heart"></i> <span id="liked-count">0</span></a>
+                <a href="#cart-section"><i class="fas fa-shopping-bag"></i> <span id="cart-count">0</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="bags-section" class="shop-section">
+            <h2>Our Collection</h2>
+            <div id="bag-list" class="product-grid">
+                </div>
+        </section>
+
+        <section id="liked-section" class="shop-section">
+            <h2>Your Wishlist</h2>
+            <div id="liked-items" class="product-grid">
+                <p class="empty-message">No items in your wishlist yet. Explore our collection!</p>
+            </div>
+        </section>
+
+        <section id="cart-section" class="shop-section">
+            <h2>Your Shopping Bag</h2>
+            <div id="cart-items" class="cart-grid">
+                <p class="empty-message">Your shopping bag is empty.</p>
+            </div>
+            <div class="cart-summary">
+                <h3>Total: $<span id="cart-total">0.00</span></h3>
+                <button class="btn primary-btn checkout-btn">Proceed to Checkout</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>"Elegance is not about being noticed, it's about being remembered."</p>
+            <p>&copy; 2023 Sahib Suri Bags. Crafted with Care.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
